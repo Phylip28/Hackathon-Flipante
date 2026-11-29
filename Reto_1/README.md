@@ -1,6 +1,18 @@
 # Hackathon-Flipante
 
+## Universidad Católica Luis Amigó
+
+## Integrantes:
+
+- Juan Felipe Rendón Herrera
+- Juan José Sánchez Nuno
+- Santiago Chavarría Valencia
+
+
+
 ## RETO 1 (Puerto Rico - La Chocita)
+
+
 
 ### Reconocimiento inicial
 Este reto consiste en analizar la red de datos de la plataforma social **Eidolon** para seleccionar al grupo ideal de invitados VIP para el concierto de J.P. Miracorta en San Juan, Puerto Rico.
@@ -133,3 +145,5 @@ Al aplicar el mismo comando con este endpoint, el servidor empieza a arrojar los
 ### Extracción y resolución del problema
 Para la extracción de los followers se empleará el script de python **extracción_followers.py** que basicamente lo que hace es obtener los datos del endpoint follows y guardarlos en un .csv llamado **follows.csv**
 
+Ahora para la resolucion del problema, la explicación detallada se encuentra en /docs/explicacion-script.md 
+Ese documento describe cómo fue que se llegó a la solucíon del problema para resolver este primer reto.
