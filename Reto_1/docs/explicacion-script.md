@@ -1,7 +1,11 @@
 # Explicación del script de solución
 
+<<<<<<< HEAD:Reto 1/docs/explicacion-script.md
 Este documento explica el procesamiento que llevó del CSV de conexiones a la respuesta final:
 qué diez figuras colocar en la zona VIP para alcanzar a la mayor cantidad de gente distinta.
+=======
+Este documento explica el procesamiento aplicado al CSV de conexiones obtenido del endpoint follows del reto: ¿Cuáles y cuántos usuarios colocar en la zona VIP para alcanzar a la mayor cantidad de gente distinta?
+>>>>>>> bf3633ca31e9aec37ad8ca78fcd26cccd59ac9a1:Reto_1/docs/explicacion-script.md
 
 ## Condiciones del ejercicio
 
