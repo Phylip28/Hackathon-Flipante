@@ -147,3 +147,9 @@ Para la extracción de los followers se empleará el script de python **extracci
 
 Ahora para la resolucion del problema, la explicación detallada se encuentra en /docs/explicacion-script.md 
 Ese documento describe cómo fue que se llegó a la solucíon del problema para resolver este primer reto.
+
+### Diagrama del proceso
+
+![Proceso de resolución del Reto 1](diagramas/proceso/proceso.gif)
+
+> **Nota:** si quieres ver el paso a paso completo de forma gráfica, revisa el [diagrama paso a paso del Reto 1](diagramas/paso-a-paso/paso-a-paso.svg).
