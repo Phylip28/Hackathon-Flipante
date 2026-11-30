@@ -152,4 +152,4 @@ Ese documento describe cómo fue que se llegó a la solucíon del problema para 
 
 ![Proceso de resolución del Reto 1](diagramas/proceso/proceso.gif)
 
-> **Nota:** si quieres ver el paso a paso completo de forma gráfica, revisa el [diagrama paso a paso del Reto 1](diagramas/paso-a-paso/paso-a-paso.svg).
+> **Nota:** si quieres ver el paso a paso completo de forma gráfica, revisa el [diagrama paso a paso del Reto 1](diagramas/paso-a-paso/paso-a-paso.gif).
