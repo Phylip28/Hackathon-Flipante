@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg viewBox="0 0 1167 742" data-layout-contract="readable-v2" role="img" lang="es" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="classic" data-quality-profile="showcase" data-node-ui="" xmlns="http://www.w3.org/2000/svg" width="1167" height="742" data-theme="light" data-archify-bake="static">
+<svg viewBox="0 0 1167 742" data-layout-contract="readable-v2" role="img" lang="es" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="signal-flow" data-quality-profile="showcase" data-node-ui="" xmlns="http://www.w3.org/2000/svg" width="1167" height="742" data-theme="dark" data-archify-bake="static">
         <title id="archify-diagram-title">Reto 1 · La Chocita — paso a paso de la solución</title>
         <desc id="archify-diagram-description">Un diagrama de flujo de trabajo generado por Archify.</desc>
         <style><![CDATA[
@@ -138,85 +138,80 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace; }
 svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace; }
 svg a.archify-drilldown-link { text-decoration: none; color: inherit; }
-svg .archify-drilldown-mark-disc { fill: #23a37b; stroke: #5eb29f; stroke-width: 1; }
-svg .archify-drilldown-mark-arrow { stroke: #ffffff; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.c-grid { stroke: #e9edf2; fill: none; }
-.c-mask { fill: #ffffff; stroke: none; }
-.c-lane-rule { stroke: #cbd5e1; fill: none; opacity: 0.7; }
-.c-lane-wash { fill: rgba(248, 250, 252, 0.65); stroke: none; }
-.c-frontend { fill: rgba(34, 211, 238, 0.15); stroke: #0891b2; }
-.c-backend { fill: rgba(52, 211, 153, 0.18); stroke: #059669; }
-.c-database { fill: rgba(167, 139, 250, 0.2); stroke: #7c3aed; }
-.c-cloud { fill: rgba(251, 191, 36, 0.18); stroke: #d97706; }
-.c-security { fill: rgba(251, 113, 133, 0.15); stroke: #e11d48; }
-.c-messagebus { fill: rgba(251, 146, 60, 0.15); stroke: #ea580c; }
-.c-external { fill: rgba(148, 163, 184, 0.18); stroke: #64748b; }
-.t-primary { fill: #111827; }
-.t-muted { fill: #5b6474; }
-.t-dim { fill: #9aa3b2; }
-.t-frontend { fill: #0891b2; }
-.t-backend { fill: #059669; }
-.t-database { fill: #7c3aed; }
-.t-cloud { fill: #d97706; }
-.t-security { fill: #e11d48; }
-.t-messagebus { fill: #ea580c; }
-.t-external { fill: #64748b; }
-.t-edge-default { fill: #5b6474; }
-.t-edge-emphasis { fill: #059669; }
-.t-edge-security { fill: #e11d48; }
-.t-edge-dashed { fill: #7c3aed; }
-svg[data-preset="classic"] .c-grid { stroke: transparent; }
-svg[data-preset="classic"][data-theme="light"] [data-node-id] > rect:not(.c-mask) { filter: drop-shadow(0 1px 1px rgba(17, 24, 39, 0.05)) drop-shadow(0 6px 12px rgba(17, 24, 39, 0.06)); }
-svg[data-preset="classic"][data-theme="light"] [data-edge-from] { stroke-linecap: round; stroke-linejoin: round; }
-svg[data-preset="classic"][data-theme="light"] .c-lane-wash { fill: rgba(17, 24, 39, 0.026); }
-svg[data-preset="classic"][data-theme="light"] .c-lane-rule { stroke: #e5e7eb; opacity: 1; }
+svg .archify-drilldown-mark-disc { fill: rgba(86, 213, 194, 0.974); stroke: #469e9f; stroke-width: 1; }
+svg .archify-drilldown-mark-arrow { stroke: rgba(6, 14, 28, 0.78); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.c-grid { stroke: #15233a; fill: none; }
+.c-mask { fill: #07101e; stroke: none; }
+.c-lane-rule { stroke: #2c4564; fill: none; opacity: 0.7; }
+.c-lane-wash { fill: rgba(9, 22, 40, 0.5); stroke: none; }
+.c-frontend { fill: rgba(6, 182, 212, 0.14); stroke: #67e8f9; }
+.c-backend { fill: rgba(16, 185, 129, 0.14); stroke: #5eead4; }
+.c-database { fill: rgba(139, 92, 246, 0.16); stroke: #c4b5fd; }
+.c-cloud { fill: rgba(245, 158, 11, 0.13); stroke: #fcd34d; }
+.c-security { fill: rgba(244, 63, 94, 0.13); stroke: #fda4af; }
+.c-messagebus { fill: rgba(249, 115, 22, 0.13); stroke: #fdba74; }
+.c-external { fill: rgba(71, 85, 105, 0.24); stroke: #a5b4c7; }
+.t-primary { fill: #f5fbff; }
+.t-muted { fill: #9eb0c7; }
+.t-dim { fill: #52667f; }
+.t-frontend { fill: #67e8f9; }
+.t-backend { fill: #5eead4; }
+.t-database { fill: #c4b5fd; }
+.t-cloud { fill: #fcd34d; }
+.t-security { fill: #fda4af; }
+.t-messagebus { fill: #fdba74; }
+.t-external { fill: #a5b4c7; }
+.t-edge-default { fill: #7890ad; }
+.t-edge-emphasis { fill: #2dd4bf; }
+.t-edge-security { fill: #fda4af; }
+.t-edge-dashed { fill: #c4b5fd; }
 svg .semantic-sigil { fill: none; stroke: currentColor; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; opacity: 0.76; }
 svg .semantic-sigil > * { vector-effect: non-scaling-stroke; }
 svg .semantic-sigil .sigil-fill { fill: currentColor; stroke: none; }
-svg .s-frontend { color: #0891b2; }
-svg .s-backend { color: #059669; }
-svg .s-database { color: #7c3aed; }
-svg .s-cloud { color: #d97706; }
-svg .s-security { color: #e11d48; }
-svg .s-messagebus { color: #ea580c; }
-svg .s-external { color: #64748b; }
+svg .s-frontend { color: #67e8f9; }
+svg .s-backend { color: #5eead4; }
+svg .s-database { color: #c4b5fd; }
+svg .s-cloud { color: #fcd34d; }
+svg .s-security { color: #fda4af; }
+svg .s-messagebus { color: #fdba74; }
+svg .s-external { color: #a5b4c7; }
 svg .brand-mark-badge { fill: #fff; stroke: none; }
 svg .brand-mark-frame { fill: none; stroke: #cbd5e1; stroke-width: 0.8; vector-effect: non-scaling-stroke; }
 svg .brand-mark-fallback { fill: none; stroke: #475569; stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round; }
 svg [data-detail-anchor] { transform-box: fill-box; transform-origin: center; }
 svg[data-focus-active] [data-focus-match][data-detail], svg[data-focus-active] [data-focus-match] [data-detail], svg[data-reach-active] [data-reach-match][data-detail], svg[data-reach-active] [data-reach-match] [data-detail], svg[data-lens-active] [data-lens-match][data-detail], svg[data-lens-active] [data-lens-match] [data-detail], svg[data-legend-preview-active] [data-legend-preview-match][data-detail], svg[data-legend-preview-active] [data-legend-preview-match] [data-detail], svg[data-intent-trace-active] [data-intent-trace-match][data-detail], svg[data-intent-trace-active] [data-intent-trace-match] [data-detail], svg[data-route-active] [data-route-match][data-detail], svg[data-route-active] [data-route-match] [data-detail], svg[data-relationship-preview-active] [data-relationship-preview][data-detail], svg[data-relationship-preview-active] [data-relationship-preview] [data-detail] { opacity: 1; }
 svg[data-focus-active] [data-focus-match] [data-detail-anchor], svg[data-reach-active] [data-reach-match] [data-detail-anchor], svg[data-lens-active] [data-lens-match] [data-detail-anchor], svg[data-legend-preview-active] [data-legend-preview-match] [data-detail-anchor], svg[data-intent-trace-active] [data-intent-trace-match] [data-detail-anchor], svg[data-route-active] [data-route-match] [data-detail-anchor] { transform: none; }
-.a-default { stroke: #64748b; fill: none; }
-.a-emphasis { stroke: #059669; fill: none; }
-.a-security { stroke: #e11d48; fill: none; stroke-dasharray: 5,5; }
-.a-dashed { stroke: #7c3aed; fill: none; stroke-dasharray: 4,4; }
-.m-default { fill: #64748b; }
-.m-emphasis { fill: #059669; }
-.m-security { fill: #e11d48; }
-.m-dashed { fill: #7c3aed; }
-.c-change-swatch-added { fill: rgba(52, 211, 153, 0.18); stroke: #059669; }
-.c-change-swatch-modified { fill: rgba(251, 191, 36, 0.18); stroke: #d97706; }
-.c-change-swatch-removed { fill: rgba(251, 113, 133, 0.15); stroke: #e11d48; }
-.c-change-badge-added { fill: #d2ece4; stroke: #059669; }
-.c-change-badge-modified { fill: #f8e7d2; stroke: #d97706; }
-.c-change-badge-removed { fill: #fad6de; stroke: #e11d48; }
+.a-default { stroke: #7890ad; fill: none; }
+.a-emphasis { stroke: #2dd4bf; fill: none; }
+.a-security { stroke: #fda4af; fill: none; stroke-dasharray: 5,5; }
+.a-dashed { stroke: #c4b5fd; fill: none; stroke-dasharray: 4,4; }
+.m-default { fill: #7890ad; }
+.m-emphasis { fill: #2dd4bf; }
+.m-security { fill: #fda4af; }
+.m-dashed { fill: #c4b5fd; }
+.c-change-swatch-added { fill: rgba(16, 185, 129, 0.14); stroke: #5eead4; }
+.c-change-swatch-modified { fill: rgba(245, 158, 11, 0.13); stroke: #fcd34d; }
+.c-change-swatch-removed { fill: rgba(244, 63, 94, 0.13); stroke: #fda4af; }
+.c-change-badge-added { fill: #17373f; stroke: #5eead4; }
+.c-change-badge-modified { fill: #333326; stroke: #fcd34d; }
+.c-change-badge-removed { fill: #332b38; stroke: #fda4af; }
 .c-change-swatch-removed { stroke-dasharray: 3,2; }
-.c-change-swatch-unchanged { fill: #ffffff; stroke: #9aa3b2; }
-.t-change-added, .t-change-badge-added { fill: #059669; }
-.t-change-modified, .t-change-badge-modified { fill: #d97706; }
-.t-change-removed, .t-change-badge-removed { fill: #e11d48; }
-.m-change-added { fill: #059669; }
-.m-change-modified { fill: #d97706; }
-.m-change-removed { fill: #e11d48; }
-svg [data-change="added"] > :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: #059669; stroke-width: 2.4; }
-svg [data-change="modified"] > :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: #d97706; stroke-width: 2.4; }
-svg [data-change="removed"] > :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: #e11d48; stroke-width: 1.6; stroke-dasharray: 5,4; }
-svg rect[data-change="added"][data-graph-role], svg [data-change="added"] > rect.c-lane-wash, svg [data-change="added"] > rect.c-lane-rule { stroke: #059669; stroke-width: 2; stroke-dasharray: none; }
-svg rect[data-change="modified"][data-graph-role], svg [data-change="modified"] > rect.c-lane-wash, svg [data-change="modified"] > rect.c-lane-rule { stroke: #d97706; stroke-width: 2; stroke-dasharray: none; }
-svg rect[data-change="removed"][data-graph-role], svg [data-change="removed"] > rect.c-lane-wash, svg [data-change="removed"] > rect.c-lane-rule { stroke: #e11d48; stroke-width: 1.4; stroke-dasharray: 5,4; }
-svg path[data-change="added"][data-edge-from], svg [data-change="added"][data-edge-from] > path { stroke: #059669; stroke-width: 2.4; }
-svg path[data-change="modified"][data-edge-from], svg [data-change="modified"][data-edge-from] > path { stroke: #d97706; stroke-width: 2.4; }
-svg path[data-change="removed"][data-edge-from], svg [data-change="removed"][data-edge-from] > path { stroke: #e11d48; stroke-width: 1.6; stroke-dasharray: 5,4; }
+.c-change-swatch-unchanged { fill: #07101e; stroke: #52667f; }
+.t-change-added, .t-change-badge-added { fill: #5eead4; }
+.t-change-modified, .t-change-badge-modified { fill: #fcd34d; }
+.t-change-removed, .t-change-badge-removed { fill: #fda4af; }
+.m-change-added { fill: #5eead4; }
+.m-change-modified { fill: #fcd34d; }
+.m-change-removed { fill: #fda4af; }
+svg [data-change="added"] > :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: #5eead4; stroke-width: 2.4; }
+svg [data-change="modified"] > :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: #fcd34d; stroke-width: 2.4; }
+svg [data-change="removed"] > :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: #fda4af; stroke-width: 1.6; stroke-dasharray: 5,4; }
+svg rect[data-change="added"][data-graph-role], svg [data-change="added"] > rect.c-lane-wash, svg [data-change="added"] > rect.c-lane-rule { stroke: #5eead4; stroke-width: 2; stroke-dasharray: none; }
+svg rect[data-change="modified"][data-graph-role], svg [data-change="modified"] > rect.c-lane-wash, svg [data-change="modified"] > rect.c-lane-rule { stroke: #fcd34d; stroke-width: 2; stroke-dasharray: none; }
+svg rect[data-change="removed"][data-graph-role], svg [data-change="removed"] > rect.c-lane-wash, svg [data-change="removed"] > rect.c-lane-rule { stroke: #fda4af; stroke-width: 1.4; stroke-dasharray: 5,4; }
+svg path[data-change="added"][data-edge-from], svg [data-change="added"][data-edge-from] > path { stroke: #5eead4; stroke-width: 2.4; }
+svg path[data-change="modified"][data-edge-from], svg [data-change="modified"][data-edge-from] > path { stroke: #fcd34d; stroke-width: 2.4; }
+svg path[data-change="removed"][data-edge-from], svg [data-change="removed"][data-edge-from] > path { stroke: #fda4af; stroke-width: 1.6; stroke-dasharray: 5,4; }
 svg [data-change="removed"], svg text[data-change="removed"] { opacity: 0.62; }
 svg [data-change="removed"] > text[data-node-label], svg [data-change="removed"][data-graph-role] > text, svg [data-change="removed"][data-edge-from] text, svg text[data-change="removed"], svg [data-er-row][data-change="removed"] > text, svg [data-class-row][data-change="removed"] > text { text-decoration: line-through; }
 svg [data-emphasis] > :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask), svg path[data-emphasis][data-edge-from], svg [data-emphasis][data-edge-from] > path { stroke-width: 3.2; }
@@ -224,19 +219,24 @@ svg [data-emphasis] > text[data-node-label] { font-weight: 800; }
 svg [data-change-context="subdued"] { opacity: 0.48; }
 svg [data-change-context="subdued"] > :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke-dasharray: none; }
 svg [data-legend-hit] { fill: transparent; stroke: transparent; stroke-width: 1.4; vector-effect: non-scaling-stroke; }
-svg [data-legend-count-badge] rect { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1; vector-effect: non-scaling-stroke; }
-svg [data-legend-count-badge] text { fill: #5b6474; font-size: 8px; font-weight: 700; text-anchor: middle; }
-svg [data-legend-kind][data-legend-selected] [data-legend-hit] { stroke: #7c3aed; stroke-width: 2.2; stroke-dasharray: 3 2; }
-svg [data-legend-kind][data-legend-selected] [data-legend-count-badge] rect { stroke: #7c3aed; stroke-width: 1.8; }
+svg [data-legend-count-badge] rect { fill: #07101e; stroke: #1d3350; stroke-width: 1; vector-effect: non-scaling-stroke; }
+svg [data-legend-count-badge] text { fill: #9eb0c7; font-size: 8px; font-weight: 700; text-anchor: middle; }
+svg [data-legend-kind][data-legend-selected] [data-legend-hit] { stroke: #c4b5fd; stroke-width: 2.2; stroke-dasharray: 3 2; }
+svg [data-legend-kind][data-legend-selected] [data-legend-count-badge] rect { stroke: #c4b5fd; stroke-width: 1.8; }
 svg [data-legend-kind][data-legend-zero] { opacity: 0.44; }
+svg[data-preset="signal-flow"] [data-legend-kind][data-legend-selected] [data-legend-hit] { filter: drop-shadow(0 0 4px #c4b5fd); }
 svg[data-legend-preview-active] [data-node-id], svg[data-legend-preview-active] [data-edge-from] { opacity: 0.11; }
 svg[data-legend-preview-active] [data-legend-preview-match] { opacity: 1; }
 svg[data-legend-preview-active] [data-legend-preview-peer] { opacity: 0.62; }
-svg[data-legend-preview-active] [data-legend-preview-selected] { filter: drop-shadow(0 0 8px #7c3aed); }
+svg[data-legend-preview-active] [data-legend-preview-selected] { filter: drop-shadow(0 0 8px #c4b5fd); }
 svg[data-lens-active] [data-node-id], svg[data-lens-active] [data-edge-from] { opacity: 0.11; }
 svg[data-lens-active] [data-lens-match] { opacity: 1; }
 svg[data-lens-active] [data-lens-peer] { opacity: 0.62; }
-svg[data-lens-active] [data-lens-selected] { filter: drop-shadow(0 0 10px #7c3aed); }
+svg[data-lens-active] [data-lens-selected] { filter: drop-shadow(0 0 10px #c4b5fd); }
+svg[data-preset="signal-flow"] .semantic-lens-flow { stroke-width: 3.7; opacity: 1; }
+svg[data-preset="signal-flow"] .semantic-lens-flow[data-direction="out"], svg[data-preset="signal-flow"] .semantic-lens-flow[data-direction="forward"] { filter: drop-shadow(0 0 6px #67e8f9); }
+svg[data-preset="signal-flow"] .semantic-lens-flow[data-direction="in"], svg[data-preset="signal-flow"] .semantic-lens-flow[data-direction="reverse"] { filter: drop-shadow(0 0 6px #c4b5fd); }
+svg[data-preset="signal-flow"] .semantic-lens-flow[data-direction="within"] { filter: drop-shadow(0 0 6px #fdba74); }
 svg[data-legend-preview-active] [data-graph-role="automatic-crossover"] > [data-graph-role="automatic-crossover-underlay"], svg[data-lens-active] [data-graph-role="automatic-crossover"] > [data-graph-role="automatic-crossover-underlay"] { opacity: 0.11; }
 svg[data-legend-preview-active] [data-graph-role="automatic-crossover"]:has(> [data-legend-preview-match]) > [data-graph-role="automatic-crossover-underlay"], svg[data-lens-active] [data-graph-role="automatic-crossover"]:has(> [data-lens-match]) > [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
 svg[data-legend-preview-active] [data-graph-role="automatic-crossover"]:has(> [data-legend-preview-peer]) > [data-graph-role="automatic-crossover-underlay"], svg[data-lens-active] [data-graph-role="automatic-crossover"]:has(> [data-lens-peer]) > [data-graph-role="automatic-crossover-underlay"] { opacity: 0.62; }
@@ -245,15 +245,15 @@ svg[data-focus-active] [data-graph-role="automatic-crossover"] > [data-graph-rol
 svg[data-focus-active] [data-lifecycle-rail] { opacity: 0; }
 svg[data-focus-active] [data-focus-match] { opacity: 1; }
 svg[data-focus-active] [data-graph-role="automatic-crossover"]:has(> [data-focus-match]) > [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
-svg[data-focus-active] [data-focus-selected] { filter: drop-shadow(0 0 10px #0891b2); }
+svg[data-focus-active] [data-focus-selected] { filter: drop-shadow(0 0 10px #67e8f9); }
 svg[data-reach-active] [data-node-id], svg[data-reach-active] [data-edge-from] { opacity: 0.09; }
 svg[data-reach-active] [data-graph-role="automatic-crossover"] > [data-graph-role="automatic-crossover-underlay"] { opacity: 0.09; }
 svg[data-reach-active] [data-reach-match] { opacity: 1; }
 svg[data-reach-active] [data-graph-role="automatic-crossover"]:has(> [data-reach-match]) > [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
-svg[data-reach-active="upstream"] [data-reach-origin] { filter: drop-shadow(0 0 11px #7c3aed); }
-svg[data-reach-active="downstream"] [data-reach-origin] { filter: drop-shadow(0 0 11px #059669); }
-svg[data-reach-active="upstream"] [data-edge-from][data-reach-match] { filter: drop-shadow(0 0 4px rgba(124, 58, 237, 0.72)); }
-svg[data-reach-active="downstream"] [data-edge-from][data-reach-match] { filter: drop-shadow(0 0 4px rgba(5, 150, 105, 0.72)); }
+svg[data-reach-active="upstream"] [data-reach-origin] { filter: drop-shadow(0 0 11px #c4b5fd); }
+svg[data-reach-active="downstream"] [data-reach-origin] { filter: drop-shadow(0 0 11px #5eead4); }
+svg[data-reach-active="upstream"] [data-edge-from][data-reach-match] { filter: drop-shadow(0 0 4px rgba(196, 181, 253, 0.72)); }
+svg[data-reach-active="downstream"] [data-edge-from][data-reach-match] { filter: drop-shadow(0 0 4px rgba(94, 234, 212, 0.72)); }
 svg[data-preset="blueprint"][data-reach-active] [data-reach-origin], svg[data-preset="blueprint"][data-reach-active] [data-edge-from][data-reach-match] { filter: none; }
 svg[data-relationship-direct-active] [data-node-id], svg[data-relationship-direct-active] [data-edge-from] { opacity: 0.16; }
 svg[data-relationship-direct-active] [data-graph-role="automatic-crossover"] > [data-graph-role="automatic-crossover-underlay"] { opacity: 0.16; }
@@ -264,10 +264,12 @@ svg[data-relationship-preview-active] [data-graph-role="automatic-crossover"]:ha
 svg[data-relationship-preview-active] [data-lifecycle-rail] { opacity: 0; }
 svg[data-relationship-preview-active] [data-relationship-preview], svg[data-relationship-preview-active] [data-relationship-preview-node] { opacity: 1; }
 svg[data-relationship-preview-active] [data-graph-role="automatic-crossover"]:has(> [data-relationship-preview]) > [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
-svg[data-relationship-preview-active] [data-relationship-preview] { filter: drop-shadow(0 0 5px #059669); }
+svg[data-relationship-preview-active] [data-relationship-preview] { filter: drop-shadow(0 0 5px #2dd4bf); }
 svg[data-relationship-preview-active] [data-relationship-preview] path, svg[data-relationship-preview-active] path[data-relationship-preview], svg[data-relationship-preview-active] [data-relationship-preview] line, svg[data-relationship-preview-active] line[data-relationship-preview], svg[data-relationship-preview-active] [data-relationship-preview] polyline, svg[data-relationship-preview-active] polyline[data-relationship-preview] { stroke-width: 2.75; }
-svg[data-relationship-preview-active] [data-relationship-preview-source] { filter: drop-shadow(0 0 7px #0891b2); }
-svg[data-relationship-preview-active] [data-relationship-preview-target] { filter: drop-shadow(0 0 7px #7c3aed); }
+svg[data-relationship-preview-active] [data-relationship-preview-source] { filter: drop-shadow(0 0 7px #67e8f9); }
+svg[data-relationship-preview-active] [data-relationship-preview-target] { filter: drop-shadow(0 0 7px #c4b5fd); }
+svg[data-preset="signal-flow"] .relationship-flow-pulse { stroke: #67e8f9; stroke-width: 3.85; filter: drop-shadow(0 0 7px #67e8f9); }
+svg[data-preset="signal-flow"] .semantic-flow-token { filter: drop-shadow(0 0 5px currentColor); }
 svg[data-intent-trace-active] [data-node-id] { fill-opacity: 0.2; stroke-opacity: 0.2; }
 svg [data-node-id] > .c-mask { fill-opacity: 1; }
 svg[data-intent-trace-active] [data-node-id][data-intent-trace-match] { fill-opacity: 1; stroke-opacity: 1; }
@@ -276,34 +278,34 @@ svg[data-intent-trace-active] [data-graph-role="automatic-crossover"] > [data-gr
 svg[data-intent-trace-active] [data-lifecycle-rail] { opacity: 0; }
 svg[data-intent-trace-active] [data-intent-trace-match] { opacity: 1; }
 svg[data-intent-trace-active] [data-graph-role="automatic-crossover"]:has(> [data-intent-trace-match]) > [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
-svg[data-intent-trace-active] [data-intent-trace-selected] { filter: drop-shadow(0 0 10px #0891b2); }
+svg[data-intent-trace-active] [data-intent-trace-selected] { filter: drop-shadow(0 0 10px #67e8f9); }
 svg[data-route-picking="target"] [data-node-id] { opacity: 0.24; }
 svg[data-route-picking="target"] [data-route-candidate], svg[data-route-picking="target"] [data-route-start] { opacity: 1; }
-svg[data-route-picking] [data-route-start] { filter: drop-shadow(0 0 10px #0891b2); }
+svg[data-route-picking] [data-route-start] { filter: drop-shadow(0 0 10px #67e8f9); }
 svg[data-route-active] [data-node-id], svg[data-route-active] [data-edge-from] { opacity: 0.11; }
 svg[data-route-active] [data-graph-role="automatic-crossover"] > [data-graph-role="automatic-crossover-underlay"] { opacity: 0.11; }
 svg[data-route-active] [data-route-match] { opacity: 1; }
 svg[data-route-active] [data-graph-role="automatic-crossover"]:has(> [data-route-match]) > [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
-svg[data-route-active] [data-route-start] { filter: drop-shadow(0 0 11px #0891b2); }
-svg[data-route-active] [data-route-end] { filter: drop-shadow(0 0 11px #e11d48); }
-svg[data-route-active] [data-route-step]:not([data-route-start]):not([data-route-end]) { filter: drop-shadow(0 0 7px #059669); }
+svg[data-route-active] [data-route-start] { filter: drop-shadow(0 0 11px #67e8f9); }
+svg[data-route-active] [data-route-end] { filter: drop-shadow(0 0 11px #fda4af); }
+svg[data-route-active] [data-route-step]:not([data-route-start]):not([data-route-end]) { filter: drop-shadow(0 0 7px #5eead4); }
 svg[data-route-journey] [data-route-match][data-route-journey-state="past"] { opacity: 0.62; }
 svg[data-route-journey] [data-route-match][data-route-journey-state="future"] { opacity: 0.34; }
 svg[data-route-journey] [data-route-match][data-route-journey-state="current"] { opacity: 1; }
 svg[data-route-journey] [data-graph-role="automatic-crossover"]:has(> [data-route-match][data-route-journey-state="past"]) > [data-graph-role="automatic-crossover-underlay"] { opacity: 0.62; }
 svg[data-route-journey] [data-graph-role="automatic-crossover"]:has(> [data-route-match][data-route-journey-state="future"]) > [data-graph-role="automatic-crossover-underlay"] { opacity: 0.34; }
 svg[data-route-journey] [data-graph-role="automatic-crossover"]:has(> [data-route-match][data-route-journey-state="current"]) > [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
-svg[data-route-journey] [data-node-id][data-route-journey-current] { filter: drop-shadow(0 0 10px #059669); }
-svg[data-route-journey] [data-edge-from][data-route-journey-current] { opacity: 1; filter: drop-shadow(0 0 6px #059669); }
-svg[data-preset="editorial"][data-focus-active] [data-focus-selected] { filter: drop-shadow(0 2px 2px rgba(17, 24, 39, 0.18)); }
-svg[data-preset="blueprint"][data-focus-active] [data-focus-selected] { filter: drop-shadow(0 0 3px #0891b2); }
+svg[data-route-journey] [data-node-id][data-route-journey-current] { filter: drop-shadow(0 0 10px #5eead4); }
+svg[data-route-journey] [data-edge-from][data-route-journey-current] { opacity: 1; filter: drop-shadow(0 0 6px #5eead4); }
+svg[data-preset="editorial"][data-focus-active] [data-focus-selected] { filter: drop-shadow(0 2px 2px rgba(245, 251, 255, 0.18)); }
+svg[data-preset="blueprint"][data-focus-active] [data-focus-selected] { filter: drop-shadow(0 0 3px #67e8f9); }
 svg[data-preset="blueprint"][data-focus-active][data-reach-active] [data-focus-selected][data-reach-origin] { filter: none; }
-svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview], svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview-source], svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview-target] { filter: drop-shadow(0 0 3px #0891b2); }
-.c-security-group { fill: transparent; stroke: #e11d48; stroke-dasharray: 4,4; }
-.c-region { fill: rgba(251, 191, 36, 0.05); stroke: #d97706; stroke-dasharray: 8,4; }
-.c-lane { fill: rgba(248, 250, 252, 0.65); stroke: #cbd5e1; stroke-dasharray: 6,6; }
-svg[data-theme="light"] { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec; --text: #111827; --text-muted: #5b6474; --text-dim: #9aa3b2; --text-faint: #6b7280; --panel: #ffffff; --panel-border: #e5e7eb; --lane-fill: rgba(248, 250, 252, 0.65); --lane-stroke: #cbd5e1; --arrow: #64748b; --arrow-emphasis: #059669; --edge-label: #5b6474; --mask: #ffffff; --frontend-fill: rgba(34, 211, 238, 0.15); --frontend-stroke: #0891b2; --backend-fill: rgba(52, 211, 153, 0.18); --backend-stroke: #059669; --database-fill: rgba(167, 139, 250, 0.2); --database-stroke: #7c3aed; --cloud-fill: rgba(251, 191, 36, 0.18); --cloud-stroke: #d97706; --security-fill: rgba(251, 113, 133, 0.15); --security-stroke: #e11d48; --messagebus-fill: rgba(251, 146, 60, 0.15); --messagebus-stroke: #ea580c; --external-fill: rgba(148, 163, 184, 0.18); --external-stroke: #64748b; --toolbar-bg: rgba(255, 255, 255, 0.92); --toolbar-border: #cbd5e1; --toolbar-text: #334155; --toolbar-hover: #ffffff; --toolbar-menu-bg: #ffffff; --reader-accent: #077f9c; }
-]]></style><rect class="archify-bake-background" x="0" y="0" width="1167" height="742" fill="#f4f5f7"/><!-- Definitions -->
+svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview], svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview-source], svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview-target] { filter: drop-shadow(0 0 3px #67e8f9); }
+.c-security-group { fill: transparent; stroke: #fda4af; stroke-dasharray: 4,4; }
+.c-region { fill: rgba(251, 191, 36, 0.05); stroke: #fcd34d; stroke-dasharray: 8,4; }
+.c-lane { fill: rgba(9, 22, 40, 0.5); stroke: #2c4564; stroke-dasharray: 6,6; }
+svg[data-theme="dark"] { --bg: #030711; --grid: #15233a; --canvas-dot: rgba(148, 163, 184, 0.16); --text: #f5fbff; --text-muted: #9eb0c7; --text-dim: #52667f; --text-faint: #7890ad; --panel: rgba(6, 14, 28, 0.78); --panel-border: #1d3350; --lane-fill: rgba(9, 22, 40, 0.5); --lane-stroke: #2c4564; --arrow: #7890ad; --arrow-emphasis: #2dd4bf; --edge-label: #7890ad; --mask: #07101e; --frontend-fill: rgba(6, 182, 212, 0.14); --frontend-stroke: #67e8f9; --backend-fill: rgba(16, 185, 129, 0.14); --backend-stroke: #5eead4; --database-fill: rgba(139, 92, 246, 0.16); --database-stroke: #c4b5fd; --cloud-fill: rgba(245, 158, 11, 0.13); --cloud-stroke: #fcd34d; --security-fill: rgba(244, 63, 94, 0.13); --security-stroke: #fda4af; --messagebus-fill: rgba(249, 115, 22, 0.13); --messagebus-stroke: #fdba74; --external-fill: rgba(71, 85, 105, 0.24); --external-stroke: #a5b4c7; --toolbar-bg: rgba(7, 16, 30, 0.86); --toolbar-border: #29415f; --toolbar-text: #e2e8f0; --toolbar-hover: rgba(15, 23, 42, 0.95); --toolbar-menu-bg: #07101e; }
+]]></style><rect class="archify-bake-background" x="0" y="0" width="1167" height="742" fill="#030711"/><!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
             <polygon points="0 0, 10 3.5, 0 7" class="m-default" />
@@ -322,22 +324,22 @@ svg[data-theme="light"] { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec;
           </pattern>
         </defs>
         <style>svg[data-node-ui] [data-node-id] > rect:not(.c-mask) { stroke-width: 1.25px; }
-:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-frontend { fill: #dff1f5; stroke: #4db0c8; }
-:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-backend { fill: #dff1ec; stroke: #4bb393; }
-:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-database { fill: #eee5fd; stroke: #a171f2; }
-:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-cloud { fill: #faeddf; stroke: #e49d4c; }
-:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-security { fill: #fbe2e7; stroke: #e95c7b; }
-:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-messagebus { fill: #fce9df; stroke: #f08750; }
-:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-external { fill: #ebedf0; stroke: #8f9bab; }
-svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-region { fill: rgba(217, 119, 6, 0.03); stroke: #d1ae85; stroke-dasharray: none; }
-svg[data-node-ui] .c-security-group { stroke: #d86a88; }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-frontend { fill: #132c3a; stroke: #4cacbc; }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-backend { fill: #122c36; stroke: #46ada1; }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-database { fill: #20253b; stroke: #8f87bf; }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-cloud { fill: #272924; stroke: #b79c40; }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-security { fill: #272331; stroke: #b87b86; }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-messagebus { fill: #272629; stroke: #b88a5c; }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] > rect:not(.c-mask).c-external { fill: #1c2534; stroke: #798698; }
+svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-region { fill: rgba(252, 211, 77, 0.03); stroke: #83815a; stroke-dasharray: none; }
+svg[data-node-ui] .c-security-group { stroke: #a57c90; }
 svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-security-group { stroke-dasharray: 4 3; }
-svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-lane { stroke: #cbd5e1; stroke-dasharray: none; }
-svg[data-node-ui] [data-graph-role="structural-frame-label-mask"] { rx: 5px; fill: #fbf1e6; stroke: #f1cba0; stroke-width: .8px; }
-svg[data-node-ui] [data-composition-frame-kind="security-group"] > [data-graph-role="structural-frame-label-mask"] { fill: #fcebef; stroke: #f4aebd; }
+svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-lane { stroke: #2c4564; stroke-dasharray: none; }
+svg[data-node-ui] [data-graph-role="structural-frame-label-mask"] { rx: 5px; fill: #202423; stroke: #645a30; stroke-width: .8px; }
+svg[data-node-ui] [data-composition-frame-kind="security-group"] > [data-graph-role="structural-frame-label-mask"] { fill: #1d1d2b; stroke: #604552; }
 svg[data-node-ui] .phase-rule { opacity: .5; stroke-dasharray: none; }
-svg[data-node-ui] .phase-chip { stroke: #cbd5e1; stroke-width: .75px; }
-svg[data-node-ui] g[data-edge-from] > rect.c-mask { rx: 7px; stroke: #cbd5e1; stroke-width: .75px; }
+svg[data-node-ui] .phase-chip { stroke: #2c4564; stroke-width: .75px; }
+svg[data-node-ui] g[data-edge-from] > rect.c-mask { rx: 7px; stroke: #2c4564; stroke-width: .75px; }
 svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] > rect.c-mask, .phase-chip) { rx: 2px; }
 svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] > rect.c-mask, .phase-chip) { rx: 3px; }</style>
 
