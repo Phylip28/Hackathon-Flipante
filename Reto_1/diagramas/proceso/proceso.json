@@ -1,0 +1,399 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Reto 1 · La Chocita — proceso de resolución",
+    "locale": "es",
+    "quality_profile": "showcase",
+    "output": "Reto_1/diagramas/proceso/proceso.html",
+    "repository": {
+      "url": "https://github.com/Phylip28/Hackathon-Flipante",
+      "provider": "github",
+      "revision": "4ede3bf1fce1e9f5a5c4203fcfd7c6efa1dd386c"
+    },
+    "legend": {
+      "entries": {
+        "external": {
+          "label": "Plataforma Eidolon"
+        },
+        "frontend": {
+          "label": "Endpoint público"
+        },
+        "security": {
+          "label": "Acceso restringido / pista"
+        },
+        "database": {
+          "label": "Datos"
+        },
+        "backend": {
+          "label": "Procesamiento (script)"
+        },
+        "cloud": {
+          "label": "Resultado"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "recon",
+      "label": "Reconocimiento"
+    },
+    {
+      "id": "extract",
+      "label": "Extracción",
+      "variant": "exception"
+    },
+    {
+      "id": "analysis",
+      "label": "Análisis"
+    },
+    {
+      "id": "result",
+      "label": "Resultado"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_hidden",
+      "label": "Acceso oculto a followers",
+      "lane": "extract",
+      "fromCol": 2,
+      "toCol": 4,
+      "variant": "security"
+    },
+    {
+      "id": "g_algo",
+      "label": "solve_chocita.py",
+      "lane": "analysis",
+      "fromCol": 0,
+      "toCol": 4,
+      "variant": "emphasis"
+    }
+  ],
+  "mainPath": [
+    "load",
+    "mutual",
+    "cliques",
+    "coverage",
+    "bnb",
+    "circle"
+  ],
+  "nodes": [
+    {
+      "id": "portal",
+      "lane": "recon",
+      "col": 0,
+      "type": "external",
+      "label": "Portal Eidolon",
+      "sublabel": "datos core vía URL",
+      "explanation": "Página con los datos core de Eidolon. El endpoint de followers aparece como 'solo personal autorizado'.",
+      "sources": [
+        {
+          "path": "Reto_1/Collections/General.yml",
+          "label": "GET /"
+        }
+      ]
+    },
+    {
+      "id": "users",
+      "lane": "recon",
+      "col": 1,
+      "type": "frontend",
+      "label": "/api/users",
+      "sublabel": "solo lista 500",
+      "sources": [
+        {
+          "path": "Reto_1/Collections/Users.yml"
+        }
+      ]
+    },
+    {
+      "id": "userid",
+      "lane": "recon",
+      "col": 2,
+      "type": "frontend",
+      "label": "/api/users/{id}",
+      "sublabel": "IDs > 500 existen",
+      "tag": "80.600 usuarios",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 17,
+          "end_line": 33
+        }
+      ]
+    },
+    {
+      "id": "probe",
+      "lane": "extract",
+      "col": 2,
+      "type": "security",
+      "label": "Sondeo de IDs",
+      "sublabel": "8 usuarios no encontrados",
+      "sources": [
+        {
+          "path": "Reto_1/Collections/Not Found User 1.yml"
+        },
+        {
+          "path": "Reto_1/Collections/Not Found User 8.yml"
+        }
+      ]
+    },
+    {
+      "id": "b64",
+      "lane": "extract",
+      "col": 3,
+      "type": "security",
+      "label": "Ruta en Base64",
+      "sublabel": "/la-chocita/acceso-…",
+      "sources": [
+        {
+          "path": "Reto_1/Collections/Decoded Path (Base 64).yml"
+        }
+      ]
+    },
+    {
+      "id": "follows",
+      "lane": "extract",
+      "col": 4,
+      "type": "security",
+      "label": "…/follows",
+      "sublabel": "Bearer token",
+      "tag": "desbloqueado",
+      "sources": [
+        {
+          "path": "Reto_1/Collections/Unlock Followers Endpoint.yml"
+        }
+      ]
+    },
+    {
+      "id": "csv",
+      "lane": "extract",
+      "col": 5,
+      "type": "database",
+      "label": "follows.csv",
+      "sublabel": "~1,2 M relaciones",
+      "tag": "follower → followed",
+      "sources": [
+        {
+          "path": "Reto_1/scripts/extracción_followers.py"
+        }
+      ]
+    },
+    {
+      "id": "load",
+      "lane": "analysis",
+      "col": 0,
+      "type": "backend",
+      "label": "Carga + bitsets",
+      "sublabel": "audiencia por figura",
+      "sources": [
+        {
+          "path": "Reto_1/scripts/solve_chocita.py",
+          "line": 10,
+          "end_line": 21
+        }
+      ]
+    },
+    {
+      "id": "mutual",
+      "lane": "analysis",
+      "col": 1,
+      "type": "backend",
+      "label": "Grafo mutuo",
+      "sublabel": "solo A↔B, 600 figuras",
+      "sources": [
+        {
+          "path": "Reto_1/scripts/solve_chocita.py",
+          "line": 23,
+          "end_line": 30
+        }
+      ]
+    },
+    {
+      "id": "cliques",
+      "lane": "analysis",
+      "col": 2,
+      "type": "backend",
+      "label": "Bron–Kerbosch",
+      "sublabel": "cliques maximales",
+      "tag": ">100 mil, máx 14",
+      "sources": [
+        {
+          "path": "Reto_1/scripts/solve_chocita.py",
+          "line": 32,
+          "end_line": 42
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "lane": "analysis",
+      "col": 3,
+      "type": "backend",
+      "label": "Fans únicos",
+      "sublabel": "unión de audiencias",
+      "sources": [
+        {
+          "path": "Reto_1/scripts/solve_chocita.py",
+          "line": 44,
+          "end_line": 49
+        }
+      ]
+    },
+    {
+      "id": "bnb",
+      "lane": "analysis",
+      "col": 4,
+      "type": "backend",
+      "label": "Ramificación y poda",
+      "sublabel": "k = 5…10, óptimo exacto",
+      "sources": [
+        {
+          "path": "Reto_1/scripts/solve_chocita.py",
+          "line": 51,
+          "end_line": 72
+        }
+      ]
+    },
+    {
+      "id": "circle",
+      "lane": "result",
+      "col": 4,
+      "type": "cloud",
+      "label": "Círculo VIP óptimo",
+      "sublabel": "10 figuras mutuas",
+      "tag": "18.624 fans",
+      "explanation": "[80015, 80074, 80149, 80170, 80245, 80288, 80320, 80390, 80443, 80492]",
+      "sources": [
+        {
+          "path": "Reto_1/docs/explicacion-script.md",
+          "label": "resultado"
+        }
+      ]
+    },
+    {
+      "id": "top10",
+      "lane": "result",
+      "col": 5,
+      "type": "external",
+      "label": "Top-10 populares",
+      "sublabel": "comparación",
+      "tag": "≈13.854 fans",
+      "sources": [
+        {
+          "path": "Reto_1/docs/explicacion-script.md",
+          "label": "comparación"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "portal",
+      "to": "users",
+      "label": "explorar"
+    },
+    {
+      "id": "e2",
+      "from": "users",
+      "to": "userid",
+      "label": "¿faltan?"
+    },
+    {
+      "id": "e3",
+      "from": "userid",
+      "to": "probe",
+      "label": "probar IDs",
+      "variant": "security"
+    },
+    {
+      "id": "e4",
+      "from": "probe",
+      "to": "b64",
+      "label": "pista",
+      "variant": "security"
+    },
+    {
+      "id": "e5",
+      "from": "b64",
+      "to": "follows",
+      "label": "token",
+      "variant": "security"
+    },
+    {
+      "id": "e6",
+      "from": "follows",
+      "to": "csv",
+      "label": "exportar",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e7",
+      "from": "csv",
+      "to": "load",
+      "label": "leer",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e8",
+      "from": "load",
+      "to": "mutual",
+      "label": "recíprocos"
+    },
+    {
+      "id": "e9",
+      "from": "mutual",
+      "to": "cliques",
+      "label": "círculos"
+    },
+    {
+      "id": "e10",
+      "from": "cliques",
+      "to": "coverage",
+      "label": "evaluar"
+    },
+    {
+      "id": "e11",
+      "from": "coverage",
+      "to": "bnb",
+      "label": "cota"
+    },
+    {
+      "id": "e12",
+      "from": "bnb",
+      "to": "circle",
+      "label": "ganador",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e13",
+      "from": "circle",
+      "to": "top10",
+      "label": "vs",
+      "variant": "dashed",
+      "role": "branch"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Condiciones del reto",
+      "items": [
+        "Grupo de 5 a 10 figuras públicas",
+        "Todos se siguen entre sí (mutuo)",
+        "Maximizar fans distintos, sin duplicar"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Conclusión",
+      "items": [
+        "Gana el círculo con públicos poco solapados",
+        "No los nombres con más seguidores"
+      ]
+    }
+  ]
+}
