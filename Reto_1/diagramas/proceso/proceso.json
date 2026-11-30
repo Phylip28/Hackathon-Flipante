@@ -64,7 +64,7 @@
     },
     {
       "id": "g_algo",
-      "label": "solve_chocita.py",
+      "label": "Script de solución",
       "lane": "analysis",
       "fromCol": 0,
       "toCol": 4,
@@ -186,8 +186,8 @@
       "lane": "analysis",
       "col": 0,
       "type": "backend",
-      "label": "Carga + bitsets",
-      "sublabel": "audiencia por figura",
+      "label": "leer los datos",
+      "sublabel": "quién sigue a cada figura",
       "sources": [
         {
           "path": "Reto_1/scripts/solve_chocita.py",
@@ -201,8 +201,8 @@
       "lane": "analysis",
       "col": 1,
       "type": "backend",
-      "label": "Grafo mutuo",
-      "sublabel": "solo A↔B, 600 figuras",
+      "label": "solo seguimientos mutuos",
+      "sublabel": "A sigue a B y B a A",
       "sources": [
         {
           "path": "Reto_1/scripts/solve_chocita.py",
@@ -216,9 +216,9 @@
       "lane": "analysis",
       "col": 2,
       "type": "backend",
-      "label": "Bron–Kerbosch",
-      "sublabel": "cliques maximales",
-      "tag": ">100 mil, máx 14",
+      "label": "buscar grupos mutuos",
+      "sublabel": "todos se siguen entre sí",
+      "tag": ">100 mil grupos",
       "sources": [
         {
           "path": "Reto_1/scripts/solve_chocita.py",
@@ -232,8 +232,8 @@
       "lane": "analysis",
       "col": 3,
       "type": "backend",
-      "label": "Fans únicos",
-      "sublabel": "unión de audiencias",
+      "label": "contar fans sin repetir",
+      "sublabel": "un fan cuenta una vez",
       "sources": [
         {
           "path": "Reto_1/scripts/solve_chocita.py",
@@ -247,8 +247,8 @@
       "lane": "analysis",
       "col": 4,
       "type": "backend",
-      "label": "Ramificación y poda",
-      "sublabel": "k = 5…10, óptimo exacto",
+      "label": "elegir el mejor grupo",
+      "sublabel": "descarta lo que no gana",
       "sources": [
         {
           "path": "Reto_1/scripts/solve_chocita.py",
@@ -347,7 +347,7 @@
       "id": "e9",
       "from": "mutual",
       "to": "cliques",
-      "label": "círculos"
+      "label": "agrupar"
     },
     {
       "id": "e10",
@@ -359,7 +359,7 @@
       "id": "e11",
       "from": "coverage",
       "to": "bnb",
-      "label": "cota"
+      "label": "comparar"
     },
     {
       "id": "e12",
