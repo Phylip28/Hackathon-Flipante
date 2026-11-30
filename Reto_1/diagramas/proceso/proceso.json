@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "Reto 1 · La Chocita — proceso de resolución",
+    "title": "Reto 1 · La Chocita — Proceso de Resolución",
     "locale": "es",
     "quality_profile": "showcase",
     "output": "Reto_1/diagramas/proceso/proceso.html",
@@ -56,7 +56,7 @@
   "groups": [
     {
       "id": "g_hidden",
-      "label": "Acceso oculto a followers",
+      "label": "Acceso Oculto a Followers",
       "lane": "extract",
       "fromCol": 2,
       "toCol": 4,
@@ -64,7 +64,7 @@
     },
     {
       "id": "g_algo",
-      "label": "Script de solución",
+      "label": "Script de Solución",
       "lane": "analysis",
       "fromCol": 0,
       "toCol": 4,
@@ -186,7 +186,7 @@
       "lane": "analysis",
       "col": 0,
       "type": "backend",
-      "label": "leer los datos",
+      "label": "Leer los Datos",
       "sublabel": "quién sigue a cada figura",
       "sources": [
         {
@@ -201,7 +201,7 @@
       "lane": "analysis",
       "col": 1,
       "type": "backend",
-      "label": "solo seguimientos mutuos",
+      "label": "Solo Seguimientos Mutuos",
       "sublabel": "A sigue a B y B a A",
       "sources": [
         {
@@ -216,7 +216,7 @@
       "lane": "analysis",
       "col": 2,
       "type": "backend",
-      "label": "buscar grupos mutuos",
+      "label": "Buscar Grupos Mutuos",
       "sublabel": "todos se siguen entre sí",
       "tag": ">100 mil grupos",
       "sources": [
@@ -232,7 +232,7 @@
       "lane": "analysis",
       "col": 3,
       "type": "backend",
-      "label": "contar fans sin repetir",
+      "label": "Contar Fans sin Repetir",
       "sublabel": "un fan cuenta una vez",
       "sources": [
         {
@@ -247,7 +247,7 @@
       "lane": "analysis",
       "col": 4,
       "type": "backend",
-      "label": "elegir el mejor grupo",
+      "label": "Elegir el Mejor Grupo",
       "sublabel": "descarta lo que no gana",
       "sources": [
         {
@@ -262,7 +262,7 @@
       "lane": "result",
       "col": 4,
       "type": "cloud",
-      "label": "Círculo VIP óptimo",
+      "label": "Círculo VIP Óptimo",
       "sublabel": "10 figuras mutuas",
       "tag": "18.624 fans",
       "explanation": "[80015, 80074, 80149, 80170, 80245, 80288, 80320, 80390, 80443, 80492]",
@@ -278,7 +278,7 @@
       "lane": "result",
       "col": 5,
       "type": "external",
-      "label": "Top-10 populares",
+      "label": "Top-10 Populares",
       "sublabel": "comparación",
       "tag": "≈13.854 fans",
       "sources": [
@@ -380,7 +380,7 @@
   "cards": [
     {
       "dot": "cyan",
-      "title": "Condiciones del reto",
+      "title": "Condiciones del Reto",
       "items": [
         "Grupo de 5 a 10 figuras públicas",
         "Todos se siguen entre sí (mutuo)",

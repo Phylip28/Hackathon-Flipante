@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="0 0 1142 672" data-layout-contract="readable-v2" role="img" lang="es" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="classic" data-quality-profile="showcase" data-node-ui="" xmlns="http://www.w3.org/2000/svg" width="1142" height="672" data-theme="light" data-archify-bake="static">
-        <title id="archify-diagram-title">Reto 1 · La Chocita — proceso de resolución</title>
+        <title id="archify-diagram-title">Reto 1 · La Chocita — Proceso de Resolución</title>
         <desc id="archify-diagram-description">Un diagrama de flujo de trabajo generado por Archify.</desc>
         <style><![CDATA[
 /*
@@ -363,9 +363,9 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
 
         <!-- Workflow groups -->
         <rect data-graph-role="structural-frame" data-composition-frame-kind="group" data-composition-frame-id="group-0" x="451.6" y="216" width="514" height="70" rx="9" class="c-security-group" stroke-width="1"/>
-        <text x="461.6" y="214" class="t-security" font-size="7" font-weight="600">Acceso oculto a followers</text>
+        <text x="461.6" y="214" class="t-security" font-size="7" font-weight="600">Acceso Oculto a Followers</text>
         <rect data-graph-role="structural-frame" data-composition-frame-kind="group" data-composition-frame-id="group-1" x="44" y="348" width="945.6" height="70" rx="9" class="c-lane" stroke-width="1"/>
-        <text x="54" y="346" class="t-backend" font-size="7" font-weight="600">Script de solución</text>
+        <text x="54" y="346" class="t-backend" font-size="7" font-weight="600">Script de Solución</text>
 
         <!-- Edge paths -->
         <path data-edge-from="portal" data-edge-to="users" data-edge-label="explorar" data-edge-key="0" data-edge-id="e1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="158,120;276,120" d="M 158 120 L 276 120" class="a-default" data-animate="edge" style="--step:6" stroke-width="1.4" marker-end="url(#arrowhead)"/>
@@ -424,8 +424,8 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
         <text data-detail="fine" x="519.6" y="146.1" class="t-frontend" font-size="7" text-anchor="middle">80.600 usuarios</text>
         </g>
 
-        <g id="node-probe" data-node-id="probe" data-node-label="Sondeo de IDs" tabindex="0" role="button" aria-label="Enfocar Sondeo de IDs, 8 usuarios no encontrados, Extracción › Acceso oculto a followers" aria-pressed="false" data-node-kind="security" data-node-sublabel="8 usuarios no encontrados" data-node-context="Extracción › Acceso oculto a followers">
-          <title>Sondeo de IDs · 8 usuarios no encontrados · Extracción › Acceso oculto a followers</title>
+        <g id="node-probe" data-node-id="probe" data-node-label="Sondeo de IDs" tabindex="0" role="button" aria-label="Enfocar Sondeo de IDs, 8 usuarios no encontrados, Extracción › Acceso Oculto a Followers" aria-pressed="false" data-node-kind="security" data-node-sublabel="8 usuarios no encontrados" data-node-context="Extracción › Acceso Oculto a Followers">
+          <title>Sondeo de IDs · 8 usuarios no encontrados · Extracción › Acceso Oculto a Followers</title>
           <rect x="455.6" y="225" width="128" height="52" rx="8" class="c-mask"/>
           <rect x="455.6" y="225" width="128" height="52" rx="8" class="c-security" data-animate="node" style="--step:9" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(461.6 231) scale(0.6875)">
@@ -436,8 +436,8 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
           <text data-detail="context" x="519.6" y="269.3" class="t-muted" font-size="8" text-anchor="middle">8 usuarios no encontrados</text>
         </g>
 
-        <g id="node-b64" data-node-id="b64" data-node-label="Ruta en Base64" tabindex="0" role="button" aria-label="Enfocar Ruta en Base64, /la-chocita/acceso-…, Extracción › Acceso oculto a followers" aria-pressed="false" data-node-kind="security" data-node-sublabel="/la-chocita/acceso-…" data-node-context="Extracción › Acceso oculto a followers">
-          <title>Ruta en Base64 · /la-chocita/acceso-… · Extracción › Acceso oculto a followers</title>
+        <g id="node-b64" data-node-id="b64" data-node-label="Ruta en Base64" tabindex="0" role="button" aria-label="Enfocar Ruta en Base64, /la-chocita/acceso-…, Extracción › Acceso Oculto a Followers" aria-pressed="false" data-node-kind="security" data-node-sublabel="/la-chocita/acceso-…" data-node-context="Extracción › Acceso Oculto a Followers">
+          <title>Ruta en Base64 · /la-chocita/acceso-… · Extracción › Acceso Oculto a Followers</title>
           <rect x="663.2" y="225" width="100" height="52" rx="8" class="c-mask"/>
           <rect x="663.2" y="225" width="100" height="52" rx="8" class="c-security" data-animate="node" style="--step:10" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(669.2 231) scale(0.6875)">
@@ -448,8 +448,8 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
           <text data-detail="context" x="713.2" y="268.8" class="t-muted" font-size="7.6" text-anchor="middle">/la-chocita/acceso-…</text>
         </g>
 
-        <g id="node-follows" data-node-id="follows" data-node-label="…/follows" tabindex="0" role="button" aria-label="Enfocar …/follows, Bearer token, Extracción › Acceso oculto a followers" aria-pressed="false" data-node-kind="security" data-node-sublabel="Bearer token" data-node-tag="desbloqueado" data-node-context="Extracción › Acceso oculto a followers">
-          <title>…/follows · Bearer token · Extracción › Acceso oculto a followers · desbloqueado</title>
+        <g id="node-follows" data-node-id="follows" data-node-label="…/follows" tabindex="0" role="button" aria-label="Enfocar …/follows, Bearer token, Extracción › Acceso Oculto a Followers" aria-pressed="false" data-node-kind="security" data-node-sublabel="Bearer token" data-node-tag="desbloqueado" data-node-context="Extracción › Acceso Oculto a Followers">
+          <title>…/follows · Bearer token · Extracción › Acceso Oculto a Followers · desbloqueado</title>
           <rect x="869.6" y="217" width="92" height="68" rx="8" class="c-mask"/>
           <rect x="869.6" y="217" width="92" height="68" rx="8" class="c-security" data-animate="node" style="--step:11" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(875.6 223) scale(0.6875)">
@@ -474,83 +474,83 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
         <text data-detail="fine" x="1065.6" y="278.9" class="t-database" font-size="7" text-anchor="middle">follower → followed</text>
         </g>
 
-        <g id="node-load" data-node-id="load" data-node-label="leer los datos" tabindex="0" role="button" aria-label="Enfocar leer los datos, quién sigue a cada figura, Análisis › Script de solución" aria-pressed="false" data-node-kind="backend" data-node-sublabel="quién sigue a cada figura" data-node-context="Análisis › Script de solución">
-          <title>leer los datos · quién sigue a cada figura · Análisis › Script de solución</title>
+        <g id="node-load" data-node-id="load" data-node-label="Leer los Datos" tabindex="0" role="button" aria-label="Enfocar Leer los Datos, quién sigue a cada figura, Análisis › Script de Solución" aria-pressed="false" data-node-kind="backend" data-node-sublabel="quién sigue a cada figura" data-node-context="Análisis › Script de Solución">
+          <title>Leer los Datos · quién sigue a cada figura · Análisis › Script de Solución</title>
           <rect x="48" y="357" width="128" height="52" rx="8" class="c-mask"/>
           <rect x="48" y="357" width="128" height="52" rx="8" class="c-backend" data-animate="node" style="--step:0" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(54 363) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="112" y="389" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">leer los datos</text>
+          <text data-node-label="" data-detail-anchor="" x="112" y="389" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Leer los Datos</text>
           <text data-detail="context" x="112" y="401.3" class="t-muted" font-size="8" text-anchor="middle">quién sigue a cada figura</text>
         </g>
 
-        <g id="node-mutual" data-node-id="mutual" data-node-label="solo seguimientos mutuos" tabindex="0" role="button" aria-label="Enfocar solo seguimientos mutuos, A sigue a B y B a A, Análisis › Script de solución" aria-pressed="false" data-node-kind="backend" data-node-sublabel="A sigue a B y B a A" data-node-context="Análisis › Script de solución">
-          <title>solo seguimientos mutuos · A sigue a B y B a A · Análisis › Script de solución</title>
+        <g id="node-mutual" data-node-id="mutual" data-node-label="Solo Seguimientos Mutuos" tabindex="0" role="button" aria-label="Enfocar Solo Seguimientos Mutuos, A sigue a B y B a A, Análisis › Script de Solución" aria-pressed="false" data-node-kind="backend" data-node-sublabel="A sigue a B y B a A" data-node-context="Análisis › Script de Solución">
+          <title>Solo Seguimientos Mutuos · A sigue a B y B a A · Análisis › Script de Solución</title>
           <rect x="242" y="357" width="160" height="52" rx="8" class="c-mask"/>
           <rect x="242" y="357" width="160" height="52" rx="8" class="c-backend" data-animate="node" style="--step:1" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(248 363) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="322" y="388.5" class="t-primary" font-size="10.5" font-weight="600" text-anchor="middle">solo seguimientos mutuos</text>
+          <text data-node-label="" data-detail-anchor="" x="322" y="388.5" class="t-primary" font-size="10.5" font-weight="600" text-anchor="middle">Solo Seguimientos Mutuos</text>
           <text data-detail="context" x="322" y="400.7" class="t-muted" font-size="8" text-anchor="middle">A sigue a B y B a A</text>
         </g>
 
-        <g id="node-cliques" data-node-id="cliques" data-node-label="buscar grupos mutuos" tabindex="0" role="button" aria-label="Enfocar buscar grupos mutuos, todos se siguen entre sí, Análisis › Script de solución" aria-pressed="false" data-node-kind="backend" data-node-sublabel="todos se siguen entre sí" data-node-tag="&gt;100 mil grupos" data-node-context="Análisis › Script de solución">
-          <title>buscar grupos mutuos · todos se siguen entre sí · Análisis › Script de solución · &gt;100 mil grupos</title>
+        <g id="node-cliques" data-node-id="cliques" data-node-label="Buscar Grupos Mutuos" tabindex="0" role="button" aria-label="Enfocar Buscar Grupos Mutuos, todos se siguen entre sí, Análisis › Script de Solución" aria-pressed="false" data-node-kind="backend" data-node-sublabel="todos se siguen entre sí" data-node-tag="&gt;100 mil grupos" data-node-context="Análisis › Script de Solución">
+          <title>Buscar Grupos Mutuos · todos se siguen entre sí · Análisis › Script de Solución · &gt;100 mil grupos</title>
           <rect x="453.6" y="349" width="132" height="68" rx="8" class="c-mask"/>
           <rect x="453.6" y="349" width="132" height="68" rx="8" class="c-backend" data-animate="node" style="--step:2" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(459.6 355) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="519.6" y="382.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">buscar grupos mutuos</text>
+          <text data-node-label="" data-detail-anchor="" x="519.6" y="382.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">Buscar Grupos Mutuos</text>
           <text data-detail="context" x="519.6" y="397.1" class="t-muted" font-size="8" text-anchor="middle">todos se siguen entre sí</text>
         <text data-detail="fine" x="519.6" y="409.9" class="t-backend" font-size="7" text-anchor="middle">&gt;100 mil grupos</text>
         </g>
 
-        <g id="node-coverage" data-node-id="coverage" data-node-label="contar fans sin repetir" tabindex="0" role="button" aria-label="Enfocar contar fans sin repetir, un fan cuenta una vez, Análisis › Script de solución" aria-pressed="false" data-node-kind="backend" data-node-sublabel="un fan cuenta una vez" data-node-context="Análisis › Script de solución">
-          <title>contar fans sin repetir · un fan cuenta una vez · Análisis › Script de solución</title>
+        <g id="node-coverage" data-node-id="coverage" data-node-label="Contar Fans sin Repetir" tabindex="0" role="button" aria-label="Enfocar Contar Fans sin Repetir, un fan cuenta una vez, Análisis › Script de Solución" aria-pressed="false" data-node-kind="backend" data-node-sublabel="un fan cuenta una vez" data-node-context="Análisis › Script de Solución">
+          <title>Contar Fans sin Repetir · un fan cuenta una vez · Análisis › Script de Solución</title>
           <rect x="637.2" y="357" width="152" height="52" rx="8" class="c-mask"/>
           <rect x="637.2" y="357" width="152" height="52" rx="8" class="c-backend" data-animate="node" style="--step:3" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(643.2 363) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="713.2" y="388.4" class="t-primary" font-size="10.4" font-weight="600" text-anchor="middle">contar fans sin repetir</text>
+          <text data-node-label="" data-detail-anchor="" x="713.2" y="388.4" class="t-primary" font-size="10.4" font-weight="600" text-anchor="middle">Contar Fans sin Repetir</text>
           <text data-detail="context" x="713.2" y="400.6" class="t-muted" font-size="8" text-anchor="middle">un fan cuenta una vez</text>
         </g>
 
-        <g id="node-bnb" data-node-id="bnb" data-node-label="elegir el mejor grupo" tabindex="0" role="button" aria-label="Enfocar elegir el mejor grupo, descarta lo que no gana, Análisis › Script de solución" aria-pressed="false" data-node-kind="backend" data-node-sublabel="descarta lo que no gana" data-node-context="Análisis › Script de solución">
-          <title>elegir el mejor grupo · descarta lo que no gana · Análisis › Script de solución</title>
+        <g id="node-bnb" data-node-id="bnb" data-node-label="Elegir el Mejor Grupo" tabindex="0" role="button" aria-label="Enfocar Elegir el Mejor Grupo, descarta lo que no gana, Análisis › Script de Solución" aria-pressed="false" data-node-kind="backend" data-node-sublabel="descarta lo que no gana" data-node-context="Análisis › Script de Solución">
+          <title>Elegir el Mejor Grupo · descarta lo que no gana · Análisis › Script de Solución</title>
           <rect x="845.6" y="357" width="140" height="52" rx="8" class="c-mask"/>
           <rect x="845.6" y="357" width="140" height="52" rx="8" class="c-backend" data-animate="node" style="--step:4" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(851.6 363) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="915.6" y="388.4" class="t-primary" font-size="10.4" font-weight="600" text-anchor="middle">elegir el mejor grupo</text>
+          <text data-node-label="" data-detail-anchor="" x="915.6" y="388.4" class="t-primary" font-size="10.4" font-weight="600" text-anchor="middle">Elegir el Mejor Grupo</text>
           <text data-detail="context" x="915.6" y="400.6" class="t-muted" font-size="8" text-anchor="middle">descarta lo que no gana</text>
         </g>
 
-        <g id="node-circle" data-node-id="circle" data-node-label="Círculo VIP óptimo" tabindex="0" role="button" aria-label="Enfocar Círculo VIP óptimo, 10 figuras mutuas, Resultado" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="10 figuras mutuas" data-node-tag="18.624 fans" data-node-context="Resultado">
-          <title>Círculo VIP óptimo · 10 figuras mutuas · Resultado · 18.624 fans</title>
+        <g id="node-circle" data-node-id="circle" data-node-label="Círculo VIP Óptimo" tabindex="0" role="button" aria-label="Enfocar Círculo VIP Óptimo, 10 figuras mutuas, Resultado" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="10 figuras mutuas" data-node-tag="18.624 fans" data-node-context="Resultado">
+          <title>Círculo VIP Óptimo · 10 figuras mutuas · Resultado · 18.624 fans</title>
           <rect x="855.6" y="476" width="120" height="68" rx="8" class="c-mask"/>
           <rect x="855.6" y="476" width="120" height="68" rx="8" class="c-cloud" data-animate="node" style="--step:5" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="cloud" class="semantic-sigil s-cloud" transform="translate(861.6 482) scale(0.6875)">
             <path d="M4.3 12.5h7.3a2.4 2.4 0 0 0 .2-4.8 4 4 0 0 0-7.5-1.3A3.1 3.1 0 0 0 4.3 12.5Z"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="915.6" y="509.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">Círculo VIP óptimo</text>
+          <text data-node-label="" data-detail-anchor="" x="915.6" y="509.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">Círculo VIP Óptimo</text>
           <text data-detail="context" x="915.6" y="524.1" class="t-muted" font-size="8" text-anchor="middle">10 figuras mutuas</text>
         <text data-detail="fine" x="915.6" y="536.9" class="t-cloud" font-size="7" text-anchor="middle">18.624 fans</text>
         </g>
 
-        <g id="node-top10" data-node-id="top10" data-node-label="Top-10 populares" tabindex="0" role="button" aria-label="Enfocar Top-10 populares, comparación, Resultado" aria-pressed="false" data-node-kind="external" data-node-sublabel="comparación" data-node-tag="≈13.854 fans" data-node-context="Resultado">
-          <title>Top-10 populares · comparación · Resultado · ≈13.854 fans</title>
+        <g id="node-top10" data-node-id="top10" data-node-label="Top-10 Populares" tabindex="0" role="button" aria-label="Enfocar Top-10 Populares, comparación, Resultado" aria-pressed="false" data-node-kind="external" data-node-sublabel="comparación" data-node-tag="≈13.854 fans" data-node-context="Resultado">
+          <title>Top-10 Populares · comparación · Resultado · ≈13.854 fans</title>
           <rect x="1013.5999999999999" y="476" width="104" height="68" rx="8" class="c-mask"/>
           <rect x="1013.5999999999999" y="476" width="104" height="68" rx="8" class="c-external" data-animate="node" style="--step:12" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(1019.5999999999999 482) scale(0.6875)">
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="1065.6" y="509" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">Top-10 populares</text>
+          <text data-node-label="" data-detail-anchor="" x="1065.6" y="509" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">Top-10 Populares</text>
           <text data-detail="context" x="1065.6" y="523.6" class="t-muted" font-size="8" text-anchor="middle">comparación</text>
         <text data-detail="fine" x="1065.6" y="536.4" class="t-external" font-size="7" text-anchor="middle">≈13.854 fans</text>
         </g>
