@@ -1,15 +1,5 @@
 # Documentación del script de solución
 
-### Universidad Católica Luis Amigó
-
-### Equipo CODERS2026
-
-### Integrantes:
-
-- Juan Felipe Rendón Herrera
-- Juan José Sánchez Nuno
-- Santiago Chavarría Valencia
-
 Este documento contempla la explicación de como fue el proceso realizado para llegar a la respuesta del reto 1. Desde la carga de los datos hasta la construcción de los algoritmos que nos permitierón formular la respuesta.
 
 ### Contexto y condiciones del reto

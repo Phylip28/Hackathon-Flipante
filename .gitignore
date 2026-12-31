@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Archify (borradores y recibos de validación de diagramas)
+.archify/

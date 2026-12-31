@@ -1,0 +1,519 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Reto 1 · La Chocita — paso a paso de la solución",
+    "locale": "es",
+    "quality_profile": "showcase",
+    "output": "Reto_1/diagramas/paso-a-paso/paso-a-paso.html",
+    "repository": {
+      "url": "https://github.com/Phylip28/Hackathon-Flipante",
+      "provider": "github",
+      "revision": "4441756998f57b949a9ab35b59c6bb9d8e3f6828"
+    },
+    "legend": {
+      "entries": {
+        "frontend": {
+          "label": "Consulta al servidor"
+        },
+        "backend": {
+          "label": "Script / análisis"
+        },
+        "security": {
+          "label": "Pista o acceso restringido"
+        },
+        "database": {
+          "label": "Archivo de datos"
+        },
+        "cloud": {
+          "label": "Resultado"
+        },
+        "external": {
+          "label": "Comparación"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "l1",
+      "label": "Reconocimiento"
+    },
+    {
+      "id": "l2",
+      "label": "Búsqueda de la pista"
+    },
+    {
+      "id": "l3",
+      "label": "Acceso a los datos",
+      "variant": "exception"
+    },
+    {
+      "id": "l4",
+      "label": "Análisis"
+    },
+    {
+      "id": "l5",
+      "label": "Resultado"
+    }
+  ],
+  "mainPath": [
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19"
+  ],
+  "nodes": [
+    {
+      "id": "s1",
+      "lane": "l1",
+      "col": 0,
+      "type": "frontend",
+      "label": "1. Abrir la página",
+      "sublabel": "followers: solo autorizados",
+      "explanation": "La ruta raíz devuelve un JSON con 3 rutas; la de followers dice 'solo personal autorizado'.",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 17,
+          "end_line": 33
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lane": "l1",
+      "col": 1,
+      "type": "frontend",
+      "label": "2. Ver lista de usuarios",
+      "sublabel": "solo muestra 500",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 33
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lane": "l1",
+      "col": 2,
+      "type": "frontend",
+      "label": "3. Buscar usuario por ID",
+      "sublabel": "existen IDs > 500",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 33
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lane": "l1",
+      "col": 3,
+      "type": "frontend",
+      "label": "4. Leer el esquema API",
+      "sublabel": "3 rutas GET + paginación",
+      "explanation": "/openapi.json confirma que es una API REST con solo 3 rutas GET y reglas de paginación.",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 35,
+          "end_line": 50
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lane": "l2",
+      "col": 0,
+      "type": "backend",
+      "label": "5. Descargar usuarios",
+      "sublabel": "script → usuarios.csv",
+      "sources": [
+        {
+          "path": "Reto_1/scripts/extracción_usuarios.py"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lane": "l2",
+      "col": 1,
+      "type": "backend",
+      "label": "6. Contar y comparar",
+      "sublabel": "faltan 8 usuarios",
+      "explanation": "IDs faltantes: 1037, 21952, 32775, 42083, 60579, 78402, 78890, 79291.",
+      "sources": [
+        {
+          "path": "Reto_1/scripts/conteo.py"
+        },
+        {
+          "path": "Reto_1/README.md",
+          "line": 63,
+          "end_line": 66
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "lane": "l2",
+      "col": 2,
+      "type": "security",
+      "label": "7. Consultar los 8 IDs",
+      "sublabel": "“Datos restringidos”",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 68,
+          "end_line": 72
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "lane": "l2",
+      "col": 3,
+      "type": "security",
+      "label": "8. Revisar encabezados",
+      "sublabel": "8 trozos de código",
+      "explanation": "Cada respuesta trae en sus encabezados HTTP un fragmento numerado 1/8 … 8/8 marcado como b64.",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 74,
+          "end_line": 87
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "lane": "l2",
+      "col": 4,
+      "type": "security",
+      "label": "9. Unir y decodificar",
+      "sublabel": "Base64 → ruta secreta",
+      "tag": "/la-chocita/acceso-…",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 89,
+          "end_line": 93
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "lane": "l3",
+      "col": 0,
+      "type": "security",
+      "label": "10. Abrir la ruta secreta",
+      "sublabel": "acertijo + 3 pistas",
+      "explanation": "La contraseña es la comida favorita de JP Miracorta, pista 'potenciasde5' y esquema Bearer en las cabeceras.",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 97,
+          "end_line": 102
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "lane": "l3",
+      "col": 1,
+      "type": "security",
+      "label": "11. Usuarios potencia de 5",
+      "sublabel": "iniciales = contraseña",
+      "tag": "mofongo",
+      "explanation": "IDs 5, 25, 125, 625, 3125, 15625 y 78125: sus iniciales forman 'mofongo'.",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 114,
+          "end_line": 124
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "lane": "l3",
+      "col": 2,
+      "type": "frontend",
+      "label": "12. Entrar con contraseña",
+      "sublabel": "Bearer mofongo",
+      "sources": [
+        {
+          "path": "Reto_1/README.md",
+          "line": 126,
+          "end_line": 139
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "lane": "l3",
+      "col": 3,
+      "type": "database",
+      "label": "13. Descargar seguidores",
+      "sublabel": "→ follows.csv",
+      "sources": [
+        {
+          "path": "Reto_1/scripts/extracción_followers.py"
+        },
+        {
+          "path": "Reto_1/README.md",
+          "line": 145,
+          "end_line": 147
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "lane": "l4",
+      "col": 0,
+      "type": "backend",
+      "label": "14. Cargar quién sigue a quién",
+      "sublabel": "seguidores por figura",
+      "sources": [
+        {
+          "path": "Reto_1/docs/explicacion-script.md",
+          "line": 16,
+          "end_line": 25
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "lane": "l4",
+      "col": 1,
+      "type": "backend",
+      "label": "15. Solo seguimientos mutuos",
+      "sublabel": "A sigue a B y B a A",
+      "sources": [
+        {
+          "path": "Reto_1/docs/explicacion-script.md",
+          "line": 27,
+          "end_line": 29
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "lane": "l4",
+      "col": 2,
+      "type": "backend",
+      "label": "16. Buscar círculos mutuos",
+      "sublabel": "todos se siguen (Bron–Kerbosch)",
+      "sources": [
+        {
+          "path": "Reto_1/docs/explicacion-script.md",
+          "line": 31,
+          "end_line": 35
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "lane": "l4",
+      "col": 3,
+      "type": "backend",
+      "label": "17. Contar fans sin repetir",
+      "sublabel": "unión de audiencias",
+      "sources": [
+        {
+          "path": "Reto_1/docs/explicacion-script.md",
+          "line": 37,
+          "end_line": 39
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "lane": "l4",
+      "col": 4,
+      "type": "backend",
+      "label": "18. Elegir el mejor grupo",
+      "sublabel": "descartar ramas inútiles",
+      "sources": [
+        {
+          "path": "Reto_1/docs/explicacion-script.md",
+          "line": 41,
+          "end_line": 46
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "lane": "l5",
+      "col": 4,
+      "type": "cloud",
+      "label": "Grupo VIP ganador",
+      "sublabel": "10 figuras",
+      "tag": "18.624 fans únicos",
+      "explanation": "[80015, 80074, 80149, 80170, 80245, 80288, 80320, 80390, 80443, 80492]",
+      "sources": [
+        {
+          "path": "Reto_1/docs/explicacion-script.md",
+          "line": 48,
+          "end_line": 52
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "lane": "l5",
+      "col": 3,
+      "type": "external",
+      "label": "Top 10 más populares",
+      "sublabel": "como comparación",
+      "tag": "13.854 fans únicos",
+      "sources": [
+        {
+          "path": "Reto_1/docs/explicacion-script.md",
+          "line": 52
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "s1",
+      "to": "s2"
+    },
+    {
+      "id": "e2",
+      "from": "s2",
+      "to": "s3"
+    },
+    {
+      "id": "e3",
+      "from": "s3",
+      "to": "s4"
+    },
+    {
+      "id": "e4",
+      "from": "s4",
+      "to": "s5",
+      "label": "automatizar",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e5",
+      "from": "s5",
+      "to": "s6"
+    },
+    {
+      "id": "e6",
+      "from": "s6",
+      "to": "s7"
+    },
+    {
+      "id": "e7",
+      "from": "s7",
+      "to": "s8",
+      "variant": "security"
+    },
+    {
+      "id": "e8",
+      "from": "s8",
+      "to": "s9",
+      "variant": "security"
+    },
+    {
+      "id": "e9",
+      "from": "s9",
+      "to": "s10",
+      "label": "nueva ruta",
+      "variant": "security",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e10",
+      "from": "s10",
+      "to": "s11",
+      "variant": "security"
+    },
+    {
+      "id": "e11",
+      "from": "s11",
+      "to": "s12",
+      "variant": "security"
+    },
+    {
+      "id": "e12",
+      "from": "s12",
+      "to": "s13",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e13",
+      "from": "s13",
+      "to": "s14",
+      "label": "datos",
+      "variant": "emphasis",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e14",
+      "from": "s14",
+      "to": "s15"
+    },
+    {
+      "id": "e15",
+      "from": "s15",
+      "to": "s16"
+    },
+    {
+      "id": "e16",
+      "from": "s16",
+      "to": "s17"
+    },
+    {
+      "id": "e17",
+      "from": "s17",
+      "to": "s18"
+    },
+    {
+      "id": "e18",
+      "from": "s18",
+      "to": "s19",
+      "label": "ganador",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e19",
+      "from": "s19",
+      "to": "s20",
+      "label": "vs",
+      "variant": "dashed",
+      "role": "branch"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Lo que pedía el reto",
+      "items": [
+        "Grupo de 5 a 10 figuras públicas",
+        "Todos se siguen entre sí",
+        "Máximo de fans distintos, sin repetir"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Conclusión",
+      "items": [
+        "Gana el grupo con públicos poco repetidos,",
+        "no el de las figuras más famosas"
+      ]
+    }
+  ]
+}
